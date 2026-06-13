@@ -1,0 +1,56 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.venv/
+env/
+venv/
+
+# Node / Next.js
+node_modules/
+.next/
+out/
+.npm
+.yarn
+
+# Databases & Cache
+*.db
+*.sqlite
+cache.db
+test_cache.db
+
+# Environment & Credentials
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+
+# IDE / Editor Settings
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS Files
+Thumbs.db
+db.ini
+ehthumbs.db
+Desktop.ini
+
+# Android & Gradle
+.gradle/
+build/
+app/build/
+local.properties
+.navigation/
+captures/
+.externalNativeBuild/
+.cxx/
+sinks/
+profiles/
+*.apk
+*.aar
+
